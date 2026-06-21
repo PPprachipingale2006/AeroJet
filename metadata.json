@@ -1,0 +1,6 @@
+{
+  "name": "AeroJet",
+  "description": "A premium flight booking and business ledger application designed with AeroJet styling, smart passenger profiles, dynamic boarding passes, and a consolidated admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

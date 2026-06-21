@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean modern wing trail + airplane silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,18 L84,54 H62 L54,88 H50 L46,88 L38,54 H16 Z" />
+    <!-- Dynamic flight accent streak -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M38,76 L54,64 L70,76 L54,72 Z" />
+</vector>
